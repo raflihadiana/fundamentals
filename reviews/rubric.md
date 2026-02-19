@@ -1,0 +1,6 @@
+# Scoring Rubric (/15)
+- Concept clarity (0-3)
+- Implementation (0-3)
+- Communication (0-3)
+- Integration (0-3)
+- Consistency (0-3)
